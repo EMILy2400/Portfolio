@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Imane Maftah</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+
+    <header class="sticky">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <h2 class="logo-text">IM<span>DEV</span></h2>
+            </div>
+            <nav class="navbar-nav">
+                <a href="#home" class="nav-item"><i class="fas fa-home"></i> <span>Home</span></a>
+                <a href="#skills" class="nav-item"><i class="fas fa-laptop-code"></i> <span>Skills</span></a>
+                <a href="#parcours" class="nav-item"><i class="fas fa-user-graduate"></i> <span>Parcours</span></a>
+                <a href="#projets" class="nav-item"><i class="fas fa-code"></i> <span>Projets</span></a>
+                <a href="#contact" class="nav-item"><i class="fas fa-envelope"></i> <span>Contact</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-flex-container">
+                <div class="hero-content">
+                    <h1>Hi There! <span class="wave">👋</span></h1>
+                    <h2 class="heading-name">I'M <span class="main-name">IMANE MAFTAH</span></h2>
+                    <div class="description-container">
+                        <h3 class="card-title">Bienvenue sur mon portfolio</h3>
+                        <p class="card-text">
+                           Je suis <strong>Imane Maftah</strong>, Développeuse Full-Stack Web & Applications, 
+  diplômée en Développement Digital – Option Web Full Stack (2025).<br><br>
+
+  Actuellement en licence professionnelle en développement web mobile à la 
+  Faculté des Sciences Aïn Chock, je conçois des applications web modernes, 
+  performantes et responsives.<br><br>
+
+  Je maîtrise les technologies suivantes : HTML, CSS, Bootstrap, JavaScript, 
+  TypeScript, React, Next.js, PHP, Laravel, Node.js, Java, ainsi que les bases 
+  de données MySQL et MongoDB.<br><br>
+
+  Durant mes expériences professionnelles chez EL GHALI SANITAIRE et YNOV Maroc, 
+  j’ai développé des applications complètes : génération de devis, gestion de stock, 
+  plateformes e-commerce, applications scolaires et réseaux sociaux.<br><br>
+
+  Organisée, créative et rigoureuse, je travaille en méthodologie Agile 
+  (Scrum, Kanban) et j’utilise Git, GitHub, Docker et Jira pour la gestion 
+  de projets collaboratifs.
+</p>
+                        </p>
+                        <div class="hero-btn-wrapper">
+                            <a href="CV .pdf" download class="btn-primary">
+                                <i class="fas fa-download"></i> Télécharger mon CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="imane.png" alt="Imane Maftah">
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <section id="skills" class="section-card">
+                <h3 class="section-title">PROFESSIONAL SKILLSET</h3>
+                <div class="skills-grid">
+                    <div class="skill-tile"><i class="devicon-html5-plain-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-css3-plain-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-javascript-plain colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-typescript-plain colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-react-original-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-nextjs-original-wordmark"></i></div>
+                    <div class="skill-tile"><i class="devicon-php-plain colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-laravel-original-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-nodejs-plain-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-mysql-plain-wordmark colored"></i></div>
+                    <div class="skill-tile"><i class="devicon-docker-plain-wordmark colored"></i></div>
+                </div>
+            </section>
+
+            <section id="parcours" class="section-card">
+                <h3 class="section-title">FORMATION</h3>
+                <div class="item">
+                    <h4 class="purple">Licence Professionnelle Développement Web Mobile</h4>
+                    <p class="subtitle">Faculté des sciences Aïn Chock</p>
+                </div>
+                <div class="item">
+                    <h4 class="purple">Diplôme en Développement Digital Full Stack</h4>
+                    <p class="subtitle">ISTICG Berrechid | 2025</p>
+                </div>
+                <div class="item">
+                    <h4 class="purple">Baccalauréat Professionnel</h4>
+                    <p class="subtitle">Lycée qualifiant TAHA HOUSSEINE | 2022</p>
+                </div>
+            </section>
+
+            <section id="experience" class="section-card">
+                <h3 class="section-title">EXPÉRIENCE PROFESSIONNELLE</h3>
+                <div class="item">
+                    <h4 class="purple">Développeuse Web - EL GHALI SANITAIRE</h4>
+                    <p class="subtitle">6 mois - Application de génération de devis et gestion du stock.</p>
+                </div>
+                <div class="item">
+                    <h4 class="purple">Stage Développeuse Web - YNOV MAROC CAMPUS</h4>
+                    <p class="subtitle">4 mois - Développement de projets web complets (e-commerce, school_app).</p>
+                </div>
+            </section>
+
+            <section id="projets" class="section-card">
+                <h3 class="section-title">MES PROJETS</h3>
+                <div class="projects-grid">
+                    <div class="project-card-view" onclick="openModal('modalDevis')">
+                        <h4 class="purple">Génération de Devis</h4>
+                        <p>Logiciel de gestion commerciale</p>
+                        <span class="view-more">Cliquez pour voir les détails</span>
+                    </div>
+                    <div class="project-card-view" onclick="openModal('modalSocial')">
+                        <h4 class="purple">dkYka - Réseau Social</h4>
+                        <p>Infrastructure Temps Réel</p>
+                        <span class="view-more">Cliquez pour voir les détails</span>
+                    </div>
+                    <div class="project-card-view" onclick="openModal('modalRH')">
+                        <h4 class="purple">Gestion des RH (SIRH)</h4>
+                        <p>Application métier Laravel</p>
+                        <span class="view-more">Cliquez pour voir les détails</span>
+                    </div>
+                    <div class="project-card-view" onclick="openModal('modalEcommerce')">
+                        <h4 class="purple">E-commerce Full-Stack</h4>
+                        <p>Solution Haute Performance</p>
+                        <span class="view-more">Cliquez pour voir les détails</span>
+                    </div>
+                    <div class="project-card-view" onclick="openModal('modalSchool')">
+                        <h4 class="purple">SmartLearning</h4>
+                        <p>Gestion Scolaire & LMS</p>
+                        <span class="view-more">Cliquez pour voir les détails</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="certifs" class="section-card">
+                <h3 class="section-title">CERTIFICATIONS</h3>
+                <div class="certif-list">
+                    <p><i class="fas fa-certificate purple"></i> <strong>Formation Full-Stack Web</strong> - JobinTech (2025-2026)</p>
+                    <p><a href="https://www.life-global.org/certificate/7b1c4d28-c920-41db-8b60-44209ba08c65" target="_blank" class="certif-link"><i class="fas fa-certificate purple"></i> Agile Project Management - HP LIFE (2025)</a></p>
+                    <p><a href="https://www.life-global.org/certificate/9344931f-5ebd-497e-bbf6-60e05fc0bf73" target="_blank" class="certif-link"><i class="fas fa-certificate purple"></i> Effective Business Websites - HP LIFE (2025)</a></p>
+                    <p><a href="https://www.udemy.com/certificate/UC-14fb5580-c74a-45f2-a492-a67c987a6e45/" target="_blank" class="certif-link"><i class="fas fa-certificate purple"></i> Git, GitLab & GitHub - Udemy (2025)</a></p>
+                    <p><a href="https://www.udemy.com/certificate/UC-b9466ac3-496c-4e37-bb4a-f6d07a98c884/" target="_blank" class="certif-link"><i class="fas fa-certificate purple"></i> WordPress : Création et gestion - Udemy (2025)</a></p>
+                    <p><i class="fas fa-certificate purple"></i> Attestations de Langues (Français & Anglais) - Altissia (2024)</p>
+                    <p><i class="fas fa-certificate purple"></i> Informatique et Bases de l’Ordinateur - STMicroelectronics (2023)</p>
+                </div>
+            </section>
+
+            <section id="contact" class="section-card">
+                <h3 class="section-title">CONTACT</h3>
+                <div class="footer-body">
+                    <p><i class="fas fa-envelope purple"></i> Maftahimane98@gmail.com</p>
+                    <p><i class="fas fa-phone purple"></i> +212 706449241</p>
+                    <p><i class="fab fa-linkedin purple"></i> <a href="https://www.linkedin.com/in/imane-maftah-804b57327/" target="_blank" class="social-link">Imane Maftah</a></p>
+                    <p><i class="fab fa-github purple"></i> <a href="https://github.com/EMILy2400" target="_blank" class="social-link">EMILy2400</a></p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="modalDevis" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalDevis')">&times;</span>
+            <h2 class="purple">Génération de Devis</h2>
+            <div class="modal-body">
+                <h4>📌 Description</h4>
+                <p>Application web dynamique conçue pour moderniser le processus de vente d'une entreprise de matériaux de construction.</p>
+                <h4>🚀 Fonctionnalités clés</h4>
+                <ul>
+                    <li>Catalogue Numérique interactif avec filtres.</li>
+                    <li>Système de panier intelligent et calcul automatique.</li>
+                    <li>Export PDF automatique via jsPDF.</li>
+                    <li>Interface entièrement responsive.</li>
+                </ul>
+                <h4>🛠️ Stack Technique</h4>
+                <p>React.js, HTML5, CSS3, JSON, jsPDF.</p>
+                <h4>💡 Défis relevés</h4>
+                <p>Logique de calcul en temps réel et intégration de la génération PDF côté client.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalSocial" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalSocial')">&times;</span>
+            <h2 class="purple">dkYka – Infrastructure Sociale</h2>
+            <div class="modal-body">
+                <h4>📌 Description</h4>
+                <p>Plateforme sociale unifiée (type Discord/WhatsApp) gérant des interactions massives en temps réel.</p>
+                <h4>🚀 Fonctionnalités clés</h4>
+                <ul>
+                    <li>Messagerie instantanée haute performance (Socket.IO).</li>
+                    <li>Gestion de profils, publications, likes et commentaires.</li>
+                    <li>Système de communautés et gestion multimédia (Stories).</li>
+                    <li>Conteneurisation Docker pour un déploiement sécurisé.</li>
+                </ul>
+                <h4>🛠️ Stack Technique</h4>
+                <p>React.js, Node.js, Express, PostgreSQL, Socket.IO, Firebase, Docker, Redis.</p>
+                <h4>💡 Expertises</h4>
+                <p>Support de 10 000 connexions simultanées et optimisation API (< 85ms).</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalRH" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalRH')">&times;</span>
+            <h2 class="purple">Plateforme SIRH</h2>
+            <div class="modal-body">
+                <h4>📌 Description</h4>
+                <p>Application centralisée pour automatiser et simplifier les processus administratifs RH.</p>
+                <h4>🚀 Fonctionnalités clés</h4>
+                <ul>
+                    <li>Gestion complète des dossiers employés et contrats.</li>
+                    <li>Workflow de validation de congés avec suivi des soldes.</li>
+                    <li>Pointage numérique et rapports de présence.</li>
+                    <li>Tableau de bord statistique pour les administrateurs.</li>
+                </ul>
+                <h4>🛠️ Stack Technique</h4>
+                <p>Laravel (PHP), MySQL, Tailwind CSS, Spatie Role-Permission.</p>
+                <h4>💡 Expertises</h4>
+                <p>Sécurité des données sensibles et automatisation des soldes via Cron jobs.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalEcommerce" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalEcommerce')">&times;</span>
+            <h2 class="purple">E-commerce Haute Performance</h2>
+            <div class="modal-body">
+                <h4>📌 Description</h4>
+                <p>Solution complète avec focus sur la sécurité et une architecture backend robuste.</p>
+                <h4>🚀 Fonctionnalités clés</h4>
+                <ul>
+                    <li>Catalogue dynamique avec recherche optimisée.</li>
+                    <li>Authentification sécurisée via Firebase Auth.</li>
+                    <li>Gestion de panier avec persistance des données.</li>
+                    <li>Architecture conteneurisée avec Docker Compose.</li>
+                </ul>
+                <h4>🛠️ Stack Technique</h4>
+                <p>React.js, Node.js, Express, PostgreSQL, Docker, Firebase.</p>
+                <h4>💡 Défis</h4>
+                <p>Modélisation SQL complexe pour l'historique de commandes et hybridation Cloud/Local.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalSchool" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modalSchool')">&times;</span>
+            <h2 class="purple">SmartLearning – Gestion Scolaire</h2>
+            <div class="modal-body">
+                <h4>📌 Description</h4>
+                <p>Système LMS complet digitalisant l'ensemble du parcours éducatif pour profs, élèves et admins.</p>
+                <h4>🚀 Fonctionnalités clés</h4>
+                <ul>
+                    <li>Espace Profs : Création de cours interactifs et examens.</li>
+                    <li>Espace Étudiants : Suivi de progression et résultats en direct.</li>
+                    <li>Admin : Gestion des inscriptions et rapports statistiques.</li>
+                    <li>Notifications temps réel via Socket.IO.</li>
+                </ul>
+                <h4>🛠️ Stack Technique</h4>
+                <p>React.js, Node.js, PostgreSQL, Socket.IO, Firebase Storage, Docker.</p>
+                <h4>💡 Expertises</h4>
+                <p>Mise en place de permissions strictes (RBAC) et interface UX fluide.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+        window.onclick = function(event) {
+            if (event.target.className === "modal") {
+                event.target.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        }
+    </script>
+</body>
+</html>
