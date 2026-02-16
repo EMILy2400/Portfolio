@@ -15,7 +15,12 @@
             <div class="logo-wrapper">
                 <h2 class="logo-text">IM<span>DEV</span></h2>
             </div>
-            <nav class="navbar-nav">
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav class="navbar-nav" id="nav-list">
                 <a href="#home" class="nav-item"><i class="fas fa-home"></i> <span>Home</span></a>
                 <a href="#skills" class="nav-item"><i class="fas fa-laptop-code"></i> <span>Skills</span></a>
                 <a href="#parcours" class="nav-item"><i class="fas fa-user-graduate"></i> <span>Parcours</span></a>
@@ -34,25 +39,24 @@
                     <div class="description-container">
                         <h3 class="card-title">Bienvenue sur mon portfolio</h3>
                         <p class="card-text">
-                           Je suis <strong>Imane Maftah</strong>, Développeuse Full-Stack Web & Applications, 
-  diplômée en Développement Digital – Option Web Full Stack (2025).<br><br>
+                            Je suis <strong>Imane Maftah</strong>, Développeuse Full-Stack Web & Applications, 
+                            diplômée en Développement Digital – Option Web Full Stack (2025).<br><br>
 
-  Actuellement en licence professionnelle en développement web mobile à la 
-  Faculté des Sciences Aïn Chock, je conçois des applications web modernes, 
-  performantes et responsives.<br><br>
+                            Actuellement en licence professionnelle en développement web mobile à la 
+                            Faculté des Sciences Aïn Chock, je conçois des applications web modernes, 
+                            performantes et responsives.<br><br>
 
-  Je maîtrise les technologies suivantes : HTML, CSS, Bootstrap, JavaScript, 
-  TypeScript, React, Next.js, PHP, Laravel, Node.js, Java, ainsi que les bases 
-  de données MySQL et MongoDB.<br><br>
+                            Je maîtrise les technologies suivantes : HTML, CSS, Bootstrap, JavaScript, 
+                            TypeScript, React, Next.js, PHP, Laravel, Node.js, Java, ainsi que les bases 
+                            de données MySQL et MongoDB.<br><br>
 
-  Durant mes expériences professionnelles chez EL GHALI SANITAIRE et YNOV Maroc, 
-  j’ai développé des applications complètes : génération de devis, gestion de stock, 
-  plateformes e-commerce, applications scolaires et réseaux sociaux.<br><br>
+                            Durant mes expériences professionnelles chez EL GHALI SANITAIRE et YNOV Maroc, 
+                            j’ai développé des applications complètes : génération de devis, gestion de stock, 
+                            plateformes e-commerce, applications scolaires et réseaux sociaux.<br><br>
 
-  Organisée, créative et rigoureuse, je travaille en méthodologie Agile 
-  (Scrum, Kanban) et j’utilise Git, GitHub, Docker et Jira pour la gestion 
-  de projets collaboratifs.
-</p>
+                            Organisée, créative et rigoureuse, je travaille en méthodologie Agile 
+                            (Scrum, Kanban) et j’utilise Git, GitHub, Docker et Jira pour la gestion 
+                            de projets collaboratifs.
                         </p>
                         <div class="hero-btn-wrapper">
                             <a href="CV .pdf" download class="btn-primary">
@@ -280,13 +284,39 @@
     </div>
 
     <script>
+        // Gestion du Menu Burger Mobile
+        const menuToggle = document.getElementById('mobile-menu');
+        const navList = document.getElementById('nav-list');
+
+        menuToggle.addEventListener('click', () => {
+            navList.classList.toggle('active');
+            menuToggle.querySelector('i').classList.toggle('fa-bars');
+            menuToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Fermer le menu si on clique sur un lien
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', () => {
+                navList.classList.remove('active');
+                menuToggle.querySelector('i').classList.add('fa-bars');
+                menuToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+
+        // Fonctions Modal
         function openModal(id) {
-            document.getElementById(id).style.display = "block";
-            document.body.style.overflow = "hidden";
+            const modal = document.getElementById(id);
+            if(modal) {
+                modal.style.display = "block";
+                document.body.style.overflow = "hidden";
+            }
         }
         function closeModal(id) {
-            document.getElementById(id).style.display = "none";
-            document.body.style.overflow = "auto";
+            const modal = document.getElementById(id);
+            if(modal) {
+                modal.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
         }
         window.onclick = function(event) {
             if (event.target.className === "modal") {
